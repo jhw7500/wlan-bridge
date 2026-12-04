@@ -36,7 +36,7 @@
 #include <limits.h>
 
 // Graceful shutdown flag (atomic for proper memory ordering)
-static atomic_int keep_running = ATOMIC_VAR_INIT(1);
+static atomic_int keep_running = 1;
 
 // Statistics display request flag (async-signal-safe)
 static volatile sig_atomic_t print_stats_requested = 0;
