@@ -88,7 +88,7 @@ expect_contains() {
     local desc="$1"
     local text="$2"
     local needle="$3"
-    if printf '%s' "$text" | grep -q "$needle"; then
+    if grep -q "$needle" < <(printf '%s' "$text"); then
         log_pass "$desc"
     else
         log_fail "$desc (missing: $needle)"
