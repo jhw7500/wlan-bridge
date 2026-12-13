@@ -10,8 +10,8 @@
 #
 # NOTE: GitHub Actions does not allow dynamic refs in `uses: ...@ref`, so this value
 # is used by a repo automation workflow that opens a PR updating all `uses:` refs.
-automation_ref: v1.90
-automation_commit: 5c522fcdf560e637614203b3faae11d24c67d3a3
+automation_ref: v1.94
+automation_commit: b475dd382347f35a3f7a4ffb1a84e75de74e2561
 
 # Global review behavior.
 # - manual triggers (e.g. @gemini-cli /review, @claude) should keep working regardless.
