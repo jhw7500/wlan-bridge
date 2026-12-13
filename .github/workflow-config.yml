@@ -10,8 +10,8 @@
 #
 # NOTE: GitHub Actions does not allow dynamic refs in `uses: ...@ref`, so this value
 # is used by a repo automation workflow that opens a PR updating all `uses:` refs.
-automation_ref: v1.90
-automation_commit: 5c522fcdf560e637614203b3faae11d24c67d3a3
+automation_ref: v1.94
+automation_commit: b475dd382347f35a3f7a4ffb1a84e75de74e2561
 
 # Global review behavior.
 # - manual triggers (e.g. @gemini-cli /review, @claude) should keep working regardless.
@@ -43,6 +43,7 @@ workflows:
   # 자동 리뷰를 사용하려면 review.auto=true로 변경하고 아래 워크플로우도 enabled: true로 설정.
   claude-code-review:
     enabled: true
+    model: "claude-opus-5-5"
     description: "Claude 자동 PR 리뷰 (per-workflow auto 명시: review.auto와 독립)"
   gemini-auto-review:
     enabled: true
